@@ -1,0 +1,10 @@
+{
+  "siteName": "Result Portal",
+  "titleTemplate": "%s · Result Portal",
+  "defaultImage": "/og-default.png",
+  "defaultImageAlt": "Result Portal",
+  "locale": "en_US",
+  "twitterSite": null,
+  "head": [],
+  "schema": null
+}

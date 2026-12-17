@@ -1,0 +1,241 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image1": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "",
+    "title": null,
+    "width": 40,
+    "height": 40,
+    "loading": "eager"
+  },
+  "link2": {
+    "text": "Results",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Notices",
+    "href": "/#notices",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Services",
+    "href": "/services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Help",
+    "href": "/#help",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Internal tool",
+  "text2": "Navigate",
+  "text3": "Results",
+  "text4": "01",
+  "text5": "Services",
+  "text6": "02",
+  "text7": "Admin tool",
+  "text8": "03",
+  "text9": "Policies",
+  "text10": "04",
+  "text11": "Appearance",
+  "text12": "Internal · exam office",
+  "text13": "CSV → results.js",
+  "text14": "Paste the marks CSV, check the preview, then copy a ready-to-paste",
+  "text15": "array into",
+  "text16": "Works fully offline",
+  "text17": "Nothing is uploaded anywhere.",
+  "text18": "This page reads the CSV in your browser only. Do not paste roll numbers or marks you are not allowed to publish.",
+  "text19": "1",
+  "text20": "Paste or load the CSV",
+  "text21": "First row must be the header. Subject marks use the subject code as the column name (for example",
+  "text22": "Choose CSV",
+  "text23": "Load sample",
+  "text24": "Sample CSV",
+  "text25": "CSV content",
+  "text26": "Target exam",
+  "text27": "The generated rows use this exam ID. To add a new exam, first add it to",
+  "text28": "in results.js, then reload.",
+  "text29": "Parse and validate",
+  "text30": "2",
+  "text31": "Map the columns",
+  "text32": "Auto-detected from the header. Change any mapping if your CSV uses different names.",
+  "text33": "Subject mark columns",
+  "text34": "Parse a CSV to see subject columns.",
+  "text35": "3",
+  "text36": "Preview and errors",
+  "text37": "Nothing parsed yet.",
+  "text38": "Roll",
+  "text39": "Reg",
+  "text40": "Name",
+  "text41": "Group",
+  "text42": "Marks",
+  "text43": "Status",
+  "text44": "Paste a CSV and press “Parse and validate”.",
+  "text45": "4",
+  "text46": "Copy the generated JS",
+  "text47": "Replace the existing",
+  "text48": "block in",
+  "text49": ". Invalid rows are skipped, never guessed.",
+  "text50": "Generate results",
+  "text51": "Copy",
+  "text52": "Download",
+  "image2": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "",
+    "title": null,
+    "width": 40,
+    "height": 40,
+    "loading": "eager"
+  },
+  "text53": "Result publication, marksheets, certificates and guardian support — in one official portal for our school and college.",
+  "text54": "Official portal",
+  "text55": "Print-ready",
+  "text56": "Mobile first",
+  "text57": "Results",
+  "link6": {
+    "text": "Exam results",
+    "href": "/#search",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Notice board",
+    "href": "/#notices",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Grading system",
+    "href": "/#grading",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link9": {
+    "text": "GPA calculator",
+    "href": "/#grading",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text58": "Services",
+  "link10": {
+    "text": "Re-scrutiny",
+    "href": "/services#rescrutiny",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Certificate",
+    "href": "/services#certificate",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Transcript",
+    "href": "/services#transcript",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Service fees",
+    "href": "/services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text59": "Help",
+  "link14": {
+    "text": "Common questions",
+    "href": "/#help",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Office hours",
+    "href": "/#help",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Policies",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text60": "Contact",
+  "text61": "Office hours",
+  "text62": "1",
+  "text63": "Enter roll and registration",
+  "text64": "Use the search card on the home page.",
+  "text65": "2",
+  "text66": "Verify the marksheet",
+  "text67": "Check subject marks, grade and GPA.",
+  "text68": "3",
+  "text69": "Apply if you need to",
+  "link18": {
+    "text": "Re-scrutiny, certificate or transcript.",
+    "href": "/services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text70": "Result notices on WhatsApp",
+  "text71": "Hear about publication day without visiting the office.",
+  "text72": "Open WhatsApp",
+  "link19": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Policies",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Results",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text73": "Offline",
+  "text74": "No upload",
+  "text75": "CSV → JS",
+  "text76": "Need help with the portal?"
+}

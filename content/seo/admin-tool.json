@@ -1,0 +1,26 @@
+{
+  "title": "CSV to results.js — Offline Result Tool",
+  "description": "Internal offline helper: paste a CSV of student marks, validate rows and generate the results.js array without uploading anything.",
+  "canonical": null,
+  "robots": {
+    "index": false,
+    "follow": true
+  },
+  "image": null,
+  "imageAlt": null,
+  "og": {
+    "title": null,
+    "description": null,
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FFFFFF\" id=\"themeColor\">"
+  ]
+}

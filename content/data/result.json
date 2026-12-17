@@ -1,0 +1,270 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image1": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "",
+    "title": null,
+    "width": 40,
+    "height": 40,
+    "loading": "eager"
+  },
+  "link2": {
+    "text": "Results",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Notices",
+    "href": "/#notices",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Services",
+    "href": "/services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Help",
+    "href": "/#help",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "EN",
+  "link6": {
+    "text": "Check result",
+    "href": "/#search",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "Navigate",
+  "text3": "Results",
+  "text4": "01",
+  "text5": "Notices",
+  "text6": "02",
+  "text7": "Services",
+  "text8": "03",
+  "text9": "Help",
+  "text10": "04",
+  "text11": "Policies",
+  "text12": "05",
+  "text13": "Appearance",
+  "text14": "Language",
+  "text15": "EN",
+  "text16": "Ask on WhatsApp",
+  "text17": "Call the exam office",
+  "link7": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Results",
+    "href": "/#search",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text18": "Result",
+  "text19": "Marksheet",
+  "text20": "Print / Save PDF",
+  "text21": "Copy share link",
+  "text22": "Re-scrutiny",
+  "text23": "Verifying the record…",
+  "text24": "No result found for this information",
+  "text25": "Check the following, then try again.",
+  "text26": "The examination and year are correct.",
+  "text27": "Roll is 6 digits and registration is 8 digits.",
+  "text28": "A result can take up to 24 hours after publication.",
+  "text29": "Search again",
+  "text30": "Ask on WhatsApp",
+  "image2": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "",
+    "title": null,
+    "width": 480,
+    "height": 480,
+    "loading": "eager"
+  },
+  "text31": "This copy is for personal use. For a sealed official copy, apply for a certificate.",
+  "text32": "Print / Save PDF",
+  "text33": "Copy share link",
+  "text34": "Re-scrutiny",
+  "text35": "Disagree with a mark?",
+  "text36": "A re-scrutiny application can be made within seven days of publication. The fee is paid manually at the office.",
+  "text37": "Apply for re-scrutiny",
+  "text38": "Recently checked",
+  "text39": "No result has been checked in this browser yet.",
+  "text40": "Check another result",
+  "text41": "Print",
+  "text42": "Re-scrutiny",
+  "text43": "Help",
+  "image3": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "",
+    "title": null,
+    "width": 40,
+    "height": 40,
+    "loading": "eager"
+  },
+  "text44": "Result publication, marksheets, certificates and guardian support — in one official portal for our school and college.",
+  "text45": "Official portal",
+  "text46": "Print-ready",
+  "text47": "Mobile first",
+  "text48": "Results",
+  "link9": {
+    "text": "Exam results",
+    "href": "/#search",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "Notice board",
+    "href": "/#notices",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Grading system",
+    "href": "/#grading",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "GPA calculator",
+    "href": "/#grading",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text49": "Services",
+  "link13": {
+    "text": "Re-scrutiny",
+    "href": "/services#rescrutiny",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "Certificate",
+    "href": "/services#certificate",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Transcript",
+    "href": "/services#transcript",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Service fees",
+    "href": "/services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text50": "Help",
+  "link17": {
+    "text": "Common questions",
+    "href": "/#help",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Office hours",
+    "href": "/#help",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Policies",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text51": "Contact",
+  "text52": "Office hours",
+  "text53": "1",
+  "text54": "Enter roll and registration",
+  "text55": "Use the search card on the home page.",
+  "text56": "2",
+  "text57": "Verify the marksheet",
+  "text58": "Check subject marks, grade and GPA.",
+  "text59": "3",
+  "text60": "Apply if you need to",
+  "link21": {
+    "text": "Re-scrutiny, certificate or transcript.",
+    "href": "/services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text61": "Result notices on WhatsApp",
+  "text62": "Hear about publication day without visiting the office.",
+  "text63": "Open WhatsApp",
+  "link22": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Policies",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Service fees",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Back to top",
+    "href": "/#search",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text64": "bKash",
+  "text65": "Nagad",
+  "text66": "Rocket",
+  "text67": "Bank transfer",
+  "text68": "Manual verification",
+  "text69": "Problem with your result?"
+}

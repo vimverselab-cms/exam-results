@@ -1,0 +1,26 @@
+{
+  "title": "Services — Re-scrutiny, Certificate & Transcript",
+  "description": "Apply for re-scrutiny, a testimonial, character certificate or academic transcript. Pay the fee manually by bKash, Nagad, Rocket or bank and send the transaction ID on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=1200&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Exam services — Bidyapeeth Model School & College",
+    "description": "Re-scrutiny, certificate and transcript requests with manual payment and WhatsApp handoff.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {},
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FFFFFF\" id=\"themeColor\">"
+  ]
+}
